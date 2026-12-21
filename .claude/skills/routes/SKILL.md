@@ -9,7 +9,7 @@ description: Use when navigating programmatically, linking between pages, adding
 
 ## Rule: Never Hardcode Route Strings
 
-**CRITICAL:** Routes must never be written as string literals in components or pages. Always import from `ROUTES`.
+Routes must never be written as string literals in components or pages. Always import from `ROUTES`.
 
 ```typescript
 // ❌ NEVER
@@ -97,10 +97,10 @@ redirect(ROUTES.LOGIN);
 
 ## Why This Pattern?
 
-| Benefit | Explanation |
-|---|---|
-| Refactoring safety | Change a URL in one place — all usages update automatically |
-| Type safety | TypeScript catches `ROUTES.DASHBORD` (typo) at compile time |
-| IDE autocompletion | `ROUTES.` shows all valid routes |
-| Access control | `PROTECTED_ROUTES` array is the single source of truth for proxy.ts |
-| No broken links | Impossible to have a mismatched path between navigation and the actual page |
+| Benefit            | Explanation                                                                 |
+| ------------------ | --------------------------------------------------------------------------- |
+| Refactoring safety | Change a URL in one place — all usages update automatically                 |
+| Type safety        | TypeScript catches `ROUTES.DASHBORD` (typo) at compile time                 |
+| IDE autocompletion | `ROUTES.` shows all valid routes                                            |
+| Access control     | `PROTECTED_ROUTES` array is the single source of truth for proxy.ts         |
+| No broken links    | Impossible to have a mismatched path between navigation and the actual page |

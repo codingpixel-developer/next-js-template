@@ -9,7 +9,7 @@ description: Rules for component size, naming conventions, file structure, TypeS
 
 ## Rule 1: Component Size Limit (300–350 lines max)
 
-**CRITICAL:** A single component file must never exceed 300–350 lines of code.
+A single component file must never exceed 300–350 lines of code.
 
 If a component is growing beyond this limit, apply one or more of these strategies:
 
@@ -37,7 +37,7 @@ app/_shared/components/forms/checkoutForm/
 
 ## Rule 2: Naming Conventions (camelCase)
 
-**CRITICAL:** All component folders and filenames must use **camelCase**.
+All component folders and filenames must use **camelCase**.
 
 ```
 // ✅ Correct — camelCase
@@ -73,7 +73,7 @@ import Image from 'next/image';
 
 // 2. Internal imports (styles last)
 import { ROUTES } from '@/app/_shared/lib/config/routes';
-import { images } from '@/public/images';
+import { images } from '@/app/_shared/assets/images';
 import styles from './componentName.module.scss';
 
 // 3. TypeScript interface
@@ -135,7 +135,7 @@ className={`${styles.button} ${styles[`button--${variant}`]} ${disabled ? styles
 
 ## Rule 7: Function Size Limit (300–350 lines max)
 
-**CRITICAL:** A single function must never exceed **300–350 lines**. If a function is growing large — whether from `if/else`/conditional logic or just doing too much — split it into smaller, focused functions. Several small functions are always preferred over one large 350-line function.
+A single function must never exceed **300–350 lines**. If a function is growing large — whether from `if/else`/conditional logic or just doing too much — split it into smaller, focused functions. Several small functions are always preferred over one large 350-line function.
 
 ```typescript
 // ❌ One long function with branches
@@ -162,5 +162,5 @@ const handleUpdate = async () => {
 ## Rule 6: No Magic Strings
 
 - Route strings → always use `ROUTES.*` (see `.claude/skills/routes/SKILL.md`)
-- Asset paths → always use `images.*` / `icons.*` (see `.claude/skills/rules/assets/SKILL.md`)
+- Asset paths → always use `images.*` / `icons.*` (see `.claude/rules/assets/SKILL.md`)
 - API endpoints → define as constants, not inline strings

@@ -9,14 +9,14 @@ description: Use when setting up new pages/routes, understanding folder structur
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
+| Layer     | Technology                                      |
+| --------- | ----------------------------------------------- |
 | Framework | Next.js 16 (App Router), React 19, TypeScript 5 |
-| Styling | Tailwind CSS v4 + SCSS/Sass modules |
-| State | Redux Toolkit + redux-persist |
-| Theme | next-themes (dark/light) |
-| Forms | Formik + Yup |
-| HTTP | Axios with token refresh |
+| Styling   | Tailwind CSS v4 + SCSS/Sass modules             |
+| State     | Redux Toolkit + redux-persist                   |
+| Theme     | next-themes (dark/light)                        |
+| Forms     | Formik + Yup                                    |
+| HTTP      | Axios with token refresh                        |
 
 ---
 
@@ -35,11 +35,11 @@ app/
 │   ├── components/
 │   │   ├── ui/                   # Reusable UI primitives
 │   │   ├── forms/                # Form-level components
-│   │   └── providers/            # StoreProvider, ThemeProvider, ToastProvider
+│   │   └── providers/            # QueryProvider, StoreProvider, ThemeProvider
 │   └── lib/
 │       ├── api/                  # Axios instance + interceptors
 │       ├── config/               # routes.ts (ROUTES, PUBLIC_ROUTES, etc.)
-│       ├── hooks/                # useAuth, useTheme, useRedux, useToast
+│       ├── hooks/                # useAuth, useTheme, useRedux
 │       ├── store/                # Redux slices + store config
 │       ├── types/                # Global TypeScript types
 │       ├── utils/                # storage.ts (cookies), assets.ts
@@ -72,8 +72,8 @@ The `@/*` alias maps to the **project root**.
 @/app/_shared/lib/hooks/useAuth   // Auth hook
 @/app/_shared/lib/store/store     // Redux store
 @/app/_shared/lib/utils/storage   // Cookie utilities
-@/public/images                   // Image asset exports
-@/public/icons                    // Icon asset exports
+@/app/_shared/assets/images       // Image asset exports
+@/app/_shared/assets/icons        // Icon asset exports
 ```
 
 > Always use `@/app/_shared/` prefix when importing from shared folders. Never use relative paths like `../../lib/`.

@@ -1,7 +1,7 @@
 /**
  * Image Assets
  *
- * Usage: import { images } from '@/public/images';
+ * Usage: import { images } from '@/app/_shared/assets/images';
  * Then use in Image component: src={images.heroBanner}
  *
  * Note: For static files, use path strings. Next.js serves files from /public at root.
