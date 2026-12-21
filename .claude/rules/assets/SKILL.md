@@ -9,7 +9,7 @@ description: Rules for asset management — adding images, icons, and fonts. Nev
 
 ## Rule: All Assets Go Through `index.ts`
 
-**CRITICAL:** Never reference asset paths directly as strings in components. Every asset must be exported from its folder's `index.ts` in `app/_shared/assets/` first.
+Never reference asset paths directly as strings in components. Every asset must be exported from its folder's `index.ts` in `app/_shared/assets/` first.
 
 The `public/` folder is **only** for files that must be served at the root URL (e.g. `favicon.ico`, `robots.txt`). Do not place app assets there.
 
@@ -79,7 +79,7 @@ import Image from 'next/image';
 
 ## Rule: Always Use Next.js `<Image />`
 
-**CRITICAL:** Never use the native `<img>` tag for displaying images. Always use the Next.js `Image` component.
+Never use the native `<img>` tag for displaying images. Always use the Next.js `Image` component.
 
 ```typescript
 // ❌ NEVER
@@ -116,6 +116,7 @@ import Image from 'next/image';
 ```
 
 **Why `<Image />`?**
+
 - Automatic WebP/AVIF format conversion
 - Lazy loading by default
 - Prevents layout shift (CLS)
